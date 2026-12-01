@@ -9,7 +9,7 @@ import os
 
 ENTRY = (
     "Kopi instan ditabur di atas es krim vanila, pahitnya mencair jadi saus, "
-    "dan ternyata itu affogato versi anak kos yang tidak punya mesin espresso."
+    "dan ternyata itu affogato versi anak kos tanpa mesin espresso."
 )
 
 
